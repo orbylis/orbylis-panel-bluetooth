@@ -17,7 +17,7 @@ private void quick_again () {
 }
 
 private Settings bluetooth_settings () {
-    return new Settings ("io.elementary.desktop.bluetooth");
+    return new Settings ("org.orbylis.desktop.bluetooth");
 }
 
 private BluetoothIndicator.Services.ObjectManager ready_manager () {

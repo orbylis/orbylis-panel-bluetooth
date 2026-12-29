@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Stand-in for the desktop's schema, with only the key the indicator reads -->
 <schemalist>
-  <schema path="/io/elementary/desktop/bluetooth/" id="io.elementary.desktop.bluetooth">
+  <schema path="/org/orbylis/desktop/bluetooth/" id="org.orbylis.desktop.bluetooth">
     <key type="b" name="enabled"><default>true</default></key>
   </schema>
 </schemalist>

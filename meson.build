@@ -5,7 +5,7 @@ project(
     meson_version : '>= 0.58'
 )
 
-gettext_name = 'com.oculusdesktop.panel.' + meson.project_name()
+gettext_name = 'org.orbylis.panel.' + meson.project_name()
 gnome = import('gnome')
 i18n = import('i18n')
 
@@ -15,7 +15,7 @@ libdir = prefix / get_option('libdir')
 
 add_global_arguments('-DGETTEXT_PACKAGE="@0@"'.format(gettext_name), language:'c')
 
-add_project_arguments('-DG_LOG_DOMAIN="com.oculusdesktop.panel.bluetooth"', language:'c')
+add_project_arguments('-DG_LOG_DOMAIN="org.orbylis.panel.bluetooth"', language:'c')
 
 gresource = gnome.compile_resources(
     'gresource',

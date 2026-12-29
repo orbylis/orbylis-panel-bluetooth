@@ -13,7 +13,7 @@ public class BluetoothIndicator.Widgets.DisplayWidget : Granite.Bin {
     }
 
     construct {
-        symbol = new BluetoothIndicator.Symbol ("/com/oculusdesktop/wingpanel/bluetooth/icons/bluetooth.svg") {
+        symbol = new BluetoothIndicator.Symbol ("/org/orbylis/wingpanel/bluetooth/icons/bluetooth.svg") {
             pixel_size = 24
         };
 

@@ -28,7 +28,7 @@ public class BluetoothIndicator.Services.ObjectManager : Object {
     public bool is_connected {get; private set; default = false; }
 
     construct {
-        settings = new Settings ("io.elementary.desktop.bluetooth");
+        settings = new Settings ("org.orbylis.desktop.bluetooth");
         create_manager.begin ();
     }
 

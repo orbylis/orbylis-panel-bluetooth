@@ -368,7 +368,7 @@ private void activating_a_row_connects_and_disconnects () {
     wait_for (() => tooltip ().has_prefix ("Bluetooth is on"), "the on state again");
 
     fakes.devices["mouse"].fail = true;
-    Test.expect_message ("com.oculusdesktop.panel.bluetooth", LogLevelFlags.LEVEL_CRITICAL, "*Page timeout*");
+    Test.expect_message ("org.orbylis.panel.bluetooth", LogLevelFlags.LEVEL_CRITICAL, "*Page timeout*");
     list ().row_activated (row ("Mouse"));
     wait_for (() => has_label (row ("Mouse"), "Unable to Connect"), "the failure");
     Test.assert_expected_messages ();
@@ -429,7 +429,7 @@ private void power_off_is_shown_and_kept () {
     assert_true (tooltip ().contains ("Middle-click to turn Bluetooth on"));
     assert_false (switch_is_on ());
     assert_false (((Gtk.Revealer) all (popover, typeof (Gtk.Revealer))[0]).reveal_child);
-    assert_false (new Settings ("io.elementary.desktop.bluetooth").get_boolean ("enabled"));
+    assert_false (new Settings ("org.orbylis.desktop.bluetooth").get_boolean ("enabled"));
 }
 
 private void without_an_adapter_the_indicator_hides () {
