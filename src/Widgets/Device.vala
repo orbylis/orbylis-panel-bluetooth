@@ -118,7 +118,7 @@ public class BluetoothIndicator.Widgets.Device : Gtk.ListBoxRow {
         ((DBusProxy) device).g_properties_changed.connect (update_status);
 
         update_status ();
-        add_css_class (Granite.STYLE_CLASS_MENUITEM);
+        add_css_class ("menuitem");
         selectable = false;
         obex_manager.active_transfers.foreach ((transfer, address)=> {
             on_obex_transfer_added (address, transfer);

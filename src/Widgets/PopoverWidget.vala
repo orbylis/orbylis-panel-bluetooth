@@ -30,7 +30,7 @@ public class BluetoothIndicator.Widgets.PopoverWidget : Gtk.Box {
         orientation = VERTICAL;
 
         main_switch = new Granite.SwitchModelButton (_("Bluetooth"));
-        main_switch.add_css_class (Granite.STYLE_CLASS_H4_LABEL);
+        main_switch.add_css_class ("title-4");
 
         devices_list = new Gtk.ListBox ();
         devices_list.set_sort_func ((Gtk.ListBoxSortFunc) compare_rows);
